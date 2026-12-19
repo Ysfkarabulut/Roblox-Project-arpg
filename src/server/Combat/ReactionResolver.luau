@@ -8,6 +8,7 @@ local Workspace = game:GetService("Workspace")
 local ReactionTable = require(game.ReplicatedStorage.Shared.Config.ReactionTable)
 local StatusService = require(script.Parent.StatusService)
 local CombatPressureService = require(script.Parent.CombatPressureService)
+local StaminaService = require(script.Parent.StaminaService)
 
 local ReactionResolver = {}
 
@@ -178,6 +179,12 @@ function ReactionResolver.ResolveEntity(entity: Instance)
 						params = def.outputParams,
 						silentBatch = true,
 					})
+				end
+				if def.staminaDrain then
+					local plr = Players:GetPlayerFromCharacter(entity)
+					if plr then
+						StaminaService.Drain(plr.UserId, def.staminaDrain)
+					end
 				end
 				if def.kind == "Chain" and def.chain then
 					chainNearby(entity, def.chain, src)

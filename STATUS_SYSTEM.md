@@ -116,6 +116,8 @@ Element tag: **matchup** = Main Hand → hedef Chest · **sinerji ağırlığı*
 | **CausticBurn** | Ignite + Poisoned → R10 | DoT (birleşik ×2) | 100% | Evet | Süre = **kısa** kalan girdi DoT |
 | **Cauterize** | Bleed + Ignite → R5 | Burst + DoT | 100% | Evet | Bleed ×0.75 anlık; Ignite → Cauterize DoT |
 | **Grounded** | Windy + Slow → R7 | Slow **%80** | 20% | Evet | Süre = max(windy, slow) |
+| **Shattered** | Slow + Bleed → R11 | Alınan direct hasar ×1.15 (4s) + Bleed ×0.5 burst | 100% | Evet | Rock Slow kaynaklı; `DamageService.victimDamageTakenMult` |
+| **Neurotoxin** | Shock + Poisoned → R12 | %35 slow (3s) + 35 stamina drain | 65% | Evet | Stamina drain yalnızca oyuncuya |
 | **WildFire** | Windy + Ignite → R9 | DoT ×**1.5** + **AoE** tick | 100% | Evet | Çevreye **yalnızca hasar**; WildFire yazılmaz |
 
 **Anlık / zincir:** Vaporize, **Chain Shock** (→ Shock), **Contamination** (→ Poisoned).  

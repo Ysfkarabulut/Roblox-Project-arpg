@@ -18,6 +18,7 @@ export type ReactionDef = {
 	outputParams: { [string]: any }?,
 	outputDpsFactor: number?, -- vs ignite dps etc.
 	chain: ("Shock" | "Poisoned")?,
+	staminaDrain: number?, -- flat stamina removed from players on trigger
 }
 
 -- Order in list is NOT priority; FIFO uses apply order
@@ -32,6 +33,10 @@ ReactionTable.List = {
 	{ id = "Contamination", a = "Wet", b = "Poisoned", kind = "Chain", chain = "Poisoned" },
 	{ id = "WildFire", a = "Windy", b = "Ignite", kind = "Status", outputStatus = "WildFire", outputDuration = 3, outputDpsFactor = 1.5 },
 	{ id = "CausticBurn", a = "Ignite", b = "Poisoned", kind = "Status", outputStatus = "CausticBurn", outputDurationFrom = "minInputs", outputDpsFactor = 2 },
+	-- R11 Shatter (Rock Slow + Bleed): half-bleed burst, target takes +15% direct damage
+	{ id = "Shatter", a = "Slow", b = "Bleed", kind = "Hybrid", burstFrom = "Bleed", burstFactor = 0.5, outputStatus = "Shattered", outputDuration = 4, outputParams = { damageTakenMult = 1.15 } },
+	-- R12 Neurotoxin (Lightning Shock + Poisoned): stamina drain + 35% slow
+	{ id = "Neurotoxin", a = "Shock", b = "Poisoned", kind = "Status", outputStatus = "Neurotoxin", outputDuration = 3, outputParams = { slowPct = 35 }, staminaDrain = 35 },
 } :: { ReactionDef }
 
 function ReactionTable.FindPair(idA: string, idB: string): ReactionDef?

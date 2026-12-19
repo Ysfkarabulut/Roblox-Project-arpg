@@ -264,6 +264,8 @@ VfxConfig.Reactions = {
 	Contamination = { scale = 1.1, ring = 7, flash = 36, label = true, kind = "poison" },
 	WildFire = { scale = 1.35, ring = 9, flash = 48, label = true, kind = "fire" },
 	CausticBurn = { scale = 1.3, ring = 8, flash = 44, label = true, kind = "acid" },
+	Shatter = { scale = 1.3, ring = 9, flash = 46, label = true, kind = "earth" },
+	Neurotoxin = { scale = 1.1, ring = 7, flash = 36, label = true, kind = "chain" },
 }
 
 VfxConfig.DefaultReaction = { scale = 1.0, ring = 8, flash = 42, label = true, kind = "neutral" }

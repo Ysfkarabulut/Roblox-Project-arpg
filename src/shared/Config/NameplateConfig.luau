@@ -133,6 +133,8 @@ local NameplateConfig = {
 		CausticBurn = { label = "Caustic Burn", color = Color3.fromRGB(180, 255, 60), debuff = true, abbrev = "CB", icon = "✸", art = "CausticBurn" },
 		Cauterize = { label = "Cauterize", color = Color3.fromRGB(255, 90, 40), debuff = true, abbrev = "Ca", icon = "⊘", art = "Cauterize" },
 		Thaw = { label = "Thaw", color = Color3.fromRGB(255, 220, 160), debuff = true, abbrev = "Th", icon = "↗", art = "Thaw" },
+		Shattered = { label = "Shattered", color = Color3.fromRGB(210, 170, 110), debuff = true, abbrev = "Sd", icon = "◇", art = "Shattered" },
+		Neurotoxin = { label = "Neurotoxin", color = Color3.fromRGB(190, 120, 255), debuff = true, abbrev = "Nt", icon = "ψ", art = "Neurotoxin" },
 		Fortify = { label = "Fortify", color = Color3.fromRGB(120, 180, 255), debuff = false, abbrev = "Fo", icon = "▣", art = "Fortify" },
 		Regen = { label = "Regen", color = Color3.fromRGB(100, 220, 140), debuff = false, abbrev = "Rg", icon = "✚", art = "Regen" },
 		Frenzy = { label = "Frenzy", color = Color3.fromRGB(255, 100, 100), debuff = false, abbrev = "Fr", icon = "!", art = "Frenzy" },

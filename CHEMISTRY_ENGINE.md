@@ -102,9 +102,9 @@ Main-hand düz vuruş on-hit imza status + element ek perk.
 
 ---
 
-## 4. Reaksiyonlar (10)
+## 4. Reaksiyonlar (12)
 
-R1 Vaporize · R2 Chain Shock · R3 Chilled · R4 Thaw · R5 Cauterize · R6 Blight · R7 Grounded · R8 Contamination · R9 Wild Fire · R10 Caustic Burn.
+R1 Vaporize · R2 Chain Shock · R3 Chilled · R4 Thaw · R5 Cauterize · R6 Blight · R7 Grounded · R8 Contamination · R9 Wild Fire · R10 Caustic Burn · **R11 Shatter** · **R12 Neurotoxin**.
 
 Detay sayılar: `STATUS_SYSTEM.md` §4 · özet: `GDD.md` §9.
 
@@ -126,6 +126,8 @@ Detay sayılar: `STATUS_SYSTEM.md` §4 · özet: `GDD.md` §9.
 | **R8** Contamination | Wet + Poisoned (kaynak) | Kaynak: Poisoned 5s | §5.2 |
 | **R9** Wild Fire | Windy + Ignite | WildFire DoT + AoE | §5.3 |
 | **R10** Caustic Burn | Ignite + Poisoned | CausticBurn DoT | — |
+| **R11** Shatter | Slow (Rock) + Bleed | Bleed ×0.5 burst + **Shattered** 4s (alınan hasar ×1.15) | — |
+| **R12** Neurotoxin | Shock (Lightning) + Poisoned | **Neurotoxin** 3s (%35 slow) + 35 stamina drain (oyuncu) | — |
 
 ### 5.2 Alan zinciri (R2, R8)
 
@@ -202,8 +204,8 @@ Alan zinciri tetiklenince her etkilenen hedef için **ayrı** `ApplyStatus` (ken
 
 ## 6. v1 dışı reaksiyon adayları (brainstorm)
 
-- Rock + Bleed → **Shatter** (savunma kırma)
-- Lightning + Poisoned → **Neurotoxin** (stamina drain)
+- ~~Rock + Bleed → Shatter~~ → R11 (kodda)
+- ~~Lightning + Poisoned → Neurotoxin~~ → R12 (kodda)
 - *Yeni öneriler backlog'da kalır — `GDD.md` §16 · evde polish `README` §3*
 
 ---

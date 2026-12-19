@@ -44,6 +44,8 @@ local DEFAULT_SLOW_PCT: { [string]: number } = {
 
 	Grounded = 80,
 
+	Neurotoxin = 35,
+
 	Hitstun = CombatConfig.HitstunMoveSlowPct or 42,
 
 }

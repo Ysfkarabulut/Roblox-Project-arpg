@@ -49,6 +49,10 @@ local function victimDamageTakenMult(entity: Instance): number
 	if slow and slow.params and typeof(slow.params.damageTakenMult) == "number" then
 		mult *= slow.params.damageTakenMult
 	end
+	local shattered = StatusService.Get(entity, "Shattered")
+	if shattered and shattered.params and typeof(shattered.params.damageTakenMult) == "number" then
+		mult *= shattered.params.damageTakenMult
+	end
 	return mult
 end
 

@@ -116,7 +116,7 @@ src/client/Inventory/ GearUI + HotbarUI (Q E R 1 2 3, sürükle-bırak)
 - Dual wield off-hand LA görsel ayrımı (opsiyonel)
 
 **3) Yeni reaksiyonlar (AO esintili ama farklı)**  
-- 1–2 yeni status çifti (`ReactionTable` + `STATUS_SYSTEM`)  
+- ✅ Kod: R11 Shatter, R12 Neurotoxin (`ReactionTable`) — Studio playtest + özel ikon/VFX evde  
 - Synergy band UI netliği (Pure / Duality / Harmony ipuçları)  
 - Reaksiyon çıktıları için kısa VFX / status ikon split
 

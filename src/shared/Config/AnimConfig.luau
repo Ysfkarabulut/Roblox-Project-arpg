@@ -183,6 +183,8 @@ AnimConfig.ReactionColor = {
 	Contamination = Color3.fromRGB(80, 200, 100),
 	WildFire = Color3.fromRGB(255, 60, 20),
 	CausticBurn = Color3.fromRGB(180, 255, 60),
+	Shatter = Color3.fromRGB(210, 170, 110),
+	Neurotoxin = Color3.fromRGB(190, 120, 255),
 }
 
 -- Sprint table built from catalog (stance key → { animId, clipName, speed, lean, label })
